@@ -36,15 +36,15 @@ Fixed scope, written delivery, asynchronous by default.
 Most of my plugins and extensions are free. These are the paid and freemium ones, licensed through
 the JetBrains Marketplace.
 
-| Plugin | What it does | Model |
-| --- | --- | --- |
-| [OpenAPI Companion](https://gaphunterlabs.com/catalog/openapi-companion/) | Resolves `$ref` against local files and warns on every one that does not resolve. | Paid |
-| [Mermaid Companion](https://gaphunterlabs.com/catalog/mermaid-companion/) | Syntax highlighting and validation for `.mmd` and `.mermaid` files. | Freemium |
-| [Ansible Companion](https://gaphunterlabs.com/catalog/ansible-companion/) | Encrypts and decrypts Ansible Vault files in the editor. | Freemium |
-| [React Native Companion](https://gaphunterlabs.com/catalog/react-native-companion/) | Runs React Native commands and Metro from a tool window without freezing the IDE. | Freemium |
-| [API Security Companion](https://gaphunterlabs.com/catalog/api-security-companion/) | Local API security checks for Java and Kotlin: hardcoded secrets, plaintext HTTP, TLS misconfiguration. | Freemium |
-| [Firestore Companion](https://gaphunterlabs.com/catalog/firestore-companion/) | Browses and edits Firestore collections and documents in a tool window. | Freemium |
-| [Refactor Simulator](https://gaphunterlabs.com/catalog/refactor-simulator/) | Previews a rename in an in-memory sandbox before any file changes. | Freemium |
+| Plugin | What it does |
+| --- | --- |
+| [OpenAPI Companion](https://gaphunterlabs.com/catalog/openapi-companion/)<br>Paid | Resolves `$ref` against local files and warns on every one that does not resolve. |
+| [Mermaid Companion](https://gaphunterlabs.com/catalog/mermaid-companion/)<br>Freemium | Syntax highlighting and validation for `.mmd` and `.mermaid` files. |
+| [Ansible Companion](https://gaphunterlabs.com/catalog/ansible-companion/)<br>Freemium | Encrypts and decrypts Ansible Vault files in the editor. |
+| [React Native Companion](https://gaphunterlabs.com/catalog/react-native-companion/)<br>Freemium | Runs React Native commands and Metro from a tool window without freezing the IDE. |
+| [API Security Companion](https://gaphunterlabs.com/catalog/api-security-companion/)<br>Freemium | Local API security checks for Java and Kotlin: hardcoded secrets, plaintext HTTP, TLS misconfiguration. |
+| [Firestore Companion](https://gaphunterlabs.com/catalog/firestore-companion/)<br>Freemium | Browses and edits Firestore collections and documents in a tool window. |
+| [Refactor Simulator](https://gaphunterlabs.com/catalog/refactor-simulator/)<br>Freemium | Previews a rename in an in-memory sandbox before any file changes. |
 
 Two free ones worth a look:
 [Background ReadAction Freeze Companion](https://gaphunterlabs.com/catalog/background-readaction-freeze-companion/),
